@@ -81,6 +81,8 @@ std::cout << list[1][0].getInteger() << "\n";
 
 // Set value using setListElement()
 list.setListElement(0,Variable("orange"));
+std::cout << list.getListElement(0).getString() << "\n";
+
 // Set element using reference from []
 list[0].setString("blueberry");
 std::cout << list[0].getString() << "\n";
@@ -91,6 +93,7 @@ output
 ```
 Apple
 12
+orange
 blueberry
 ```
 
