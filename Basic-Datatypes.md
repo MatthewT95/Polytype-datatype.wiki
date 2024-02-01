@@ -1,10 +1,8 @@
-# Value types
-
-## Integer
+# Integer
 
 The integer datatype stores a single whole number which can be negative,positive or zero.
 
-### Header
+## Header
 
 ```cpp
 // Creates a new Integer Variable with given value and lockmode
@@ -20,7 +18,7 @@ long long getInteger() const;
 static Variable castInteger(Variable value);
 ```
 
-### Examples
+## Examples
 
 ```cpp
 Variable(20); // Creates a integer variable with value of 20
@@ -32,11 +30,11 @@ a.setInteger(20); // Sets value to Integer 20
 a.getInteger(); // returns int with value 20
 ```
 
-## Float
+# Float
 
 The float datatype stores a single real number which can be negative,positive or zero.
 
-### Header
+## Header
 
 ```cpp
 // Creates a new float Variable with given value and lockmode
@@ -52,7 +50,7 @@ double getFloat() const;
 static Variable castFloat(Variable value);
 ```
 
-### Examples
+## Examples
 
 ```cpp
 Variable(22.5); // Creates a float variable with value of 20.5
@@ -64,11 +62,11 @@ a.setFloat(30.34); // Sets value to Float 30.34
 a.getFloat(); // returns double with value 30.34
 ```
 
-## String
+# String
 
 The string datatype stores a string of text.
 
-### Header
+## Header
 
 ```cpp
 // Creates a new string Variable with given value and lockmode
@@ -84,7 +82,7 @@ std::string getString() const;
 static Variable castString(Variable value);
 ```
 
-### Examples
+## Examples
 
 ```cpp
 Variable("apple"); // Creates a float variable with value of "apple"
@@ -96,11 +94,11 @@ a.setString("pie"); // Sets value to string "pie"
 a.getString(); // returns std::string with value "pie"
 ```
 
-## Boolean
+# Boolean
 
 The boolean datatype stores a true or false value.
 
-### Header
+## Header
 
 ```cpp
 // Creates a new boolean Variable with given value and lockmode
@@ -116,7 +114,7 @@ bool getBoolean() const;
 static Variable castBoolean(Variable value);
 ```
 
-### Examples
+## Examples
 
 ```cpp
 Variable(true); // Creates a boolean variable with value of true
@@ -127,107 +125,3 @@ Variable a(true);
 a.setString(false); // Sets value to boolean false
 a.getString(); // returns bool with value false
 ```
-
-# Collection datatypes
-
-## List
-
-The list type can store a collection of Variables, which are index. A list can be locked to store only store elements of a specific datatype.
-
-### Header
-
-```cpp
-// Makes target variable a empty list
-void makeList();
-// Makes target variable a empty list locked to specific datatype
-void makeList(Datatypes dt);
-// Returns an empty list.
-// Use when appending a element to list or dictionarly that has its elements
-//   locked to list type
-static Variable createList();
-// Returns an empty list locked to a specific datatype
-// Use when appending a element to list or dictionarly that has its elements
-//   locked to list type
-static Variable createList(Datatypes dt, bool locked = false);
-// Appends a Variable to the list
-// We throw exception if list is type locked to a type different then the value
-void appendListElement(Variable value);
-// Returns a Variable reference to a list element
-Variable& getListElement(unsigned int index);
-// Returns a Variable value of list element
-Variable getListElementCopy(unsigned int index) const;
-// Updates the value of an element at given index
-// We throw exception if list is type locked to a type different then the value
-void setListElement(unsigned int index, Variable value);
-// Removes an element at given index in list
-void removeListElement(unsigned int index);
-// Returns the total number of elements in the list
-unsigned int getListElementsCount();
-// Removes all elements from list
-void clearListElements();
-// Adds elements of fillValue untill list reaches target size
-void fillList(unsigned int targetSize, Variable fillValue);
-// Repeatly removes last element until list reaches target size
-void pruneList(unsigned int targetSize);
-// If variable is of type list, this will return a reference to element at given index
-Variable& operator[](unsigned int index);
-```
-
-### Creating a new list
-
-```cpp
-Variable a;
-Variable b;
-// Makes a empty list
-a.makeList();
-// Makes b an empty list locked to integers
-b.makeList(Datatypes::Integer);
-
-// Declares c to be an empty list
-Variable c = Variable::createList();
-// Declares d to be an empty list locked to booleans
-Variable d = Variable::createList(Datatypes::boolean);
-```
-
-### Appending, setting and accessing list elements
-
-```cpp
-// Creates a new list
-Variable list=Variable::createList();
-// Appends string value to list
-list.appendListElement(Variable("Apple"));
-// Appends empty list to list
-list.appendListElement(Variable::createList());
-// Appends integer 12 to nested list
-list[1].appendListElement(Variable(12));
-
-// Accesses list using getListElement
-std::cout << list.getListElement(0).getString() << "\n";
-// Access list using []
-std::cout << list[1][0].getInteger() << "\n";
-```
-
-output
-
-```
-Apple
-12
-```
-
-## Dictionary
-
-## Stack
-
-## Queue
-
-# Reference datatypes
-
-## Pointer
-
-# Special datatypes
-
-## None
-
-## Any
-
-## Error
