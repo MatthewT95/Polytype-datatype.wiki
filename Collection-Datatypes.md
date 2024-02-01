@@ -81,6 +81,7 @@ std::cout << list[1][0].getInteger() << "\n";
 
 // Set value using setListElement()
 list.setListElement(0,Variable("orange"));
+// Set element using reference from []
 list[0].setString("blueberry");
 std::cout << list[0].getString() << "\n";
 ```
