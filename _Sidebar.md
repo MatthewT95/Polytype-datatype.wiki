@@ -1,1 +1,1 @@
-# Sidebar
+[Basic datatypes](basic-datatypes)
