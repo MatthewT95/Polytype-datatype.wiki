@@ -4,7 +4,7 @@
 
 The integer datatype stores a single whole number which can be negative,positive or zero.
 
-Header:
+### Header
 
 ```cpp
 // Creates a new Integer Variable with given value and lockmode
@@ -20,7 +20,7 @@ long long getInteger() const;
 static Variable castInteger(Variable value);
 ```
 
-Examples:
+### Examples
 
 ```cpp
 Variable(20); // Creates a integer variable with value of 20
@@ -36,7 +36,7 @@ a.getInteger(); // returns int with value 20
 
 The float datatype stores a single real number which can be negative,positive or zero.
 
-Header:
+### Header
 
 ```cpp
 // Creates a new float Variable with given value and lockmode
@@ -52,7 +52,7 @@ double getFloat() const;
 static Variable castFloat(Variable value);
 ```
 
-Examples:
+### Examples
 
 ```cpp
 Variable(22.5); // Creates a float variable with value of 20.5
@@ -68,7 +68,7 @@ a.getFloat(); // returns double with value 30.34
 
 The string datatype stores a string of text.
 
-Header:
+### Header
 
 ```cpp
 // Creates a new string Variable with given value and lockmode
@@ -84,7 +84,7 @@ std::string getString() const;
 static Variable castString(Variable value);
 ```
 
-Examples:
+### Examples
 
 ```cpp
 Variable("apple"); // Creates a float variable with value of "apple"
@@ -100,7 +100,7 @@ a.getString(); // returns std::string with value "pie"
 
 The boolean datatype stores a true or false value.
 
-Header:
+### Header
 
 ```cpp
 // Creates a new boolean Variable with given value and lockmode
@@ -116,7 +116,7 @@ bool getBoolean() const;
 static Variable castBoolean(Variable value);
 ```
 
-Examples:
+### Examples
 
 ```cpp
 Variable(true); // Creates a boolean variable with value of true
@@ -134,7 +134,7 @@ a.getString(); // returns bool with value false
 
 The list type can store a collection of Variables, which are index. A list can be locked to store only store elements of a specific datatype.
 
-Header:
+### Header
 
 ```cpp
 // Makes target variable a empty list
@@ -173,7 +173,7 @@ void pruneList(unsigned int targetSize);
 Variable& operator[](unsigned int index);
 ```
 
-**Creating a new list**
+### Creating a new list
 
 ```cpp
 Variable a;
@@ -189,7 +189,7 @@ Variable c = Variable::createList();
 Variable d = Variable::createList(Datatypes::boolean);
 ```
 
-**Appending, setting and accessing list elements**
+### Appending, setting and accessing list elements
 
 ```cpp
 // Creates a new list
