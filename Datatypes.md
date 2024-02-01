@@ -1,12 +1,6 @@
-[Integer](#integer)
-[Float](#float)
-[String](#string)
-[Boolean](#boolean)
-[List](#list)
+# Value types
 
-## Value types
-
-### Integer
+## Integer
 
 The integer datatype stores a single whole number which can be negative,positive or zero.
 
@@ -38,7 +32,7 @@ a.setInteger(20); // Sets value to Integer 20
 a.getInteger(); // returns int with value 20
 ```
 
-### Float
+## Float
 
 The float datatype stores a single real number which can be negative,positive or zero.
 
@@ -70,7 +64,7 @@ a.setFloat(30.34); // Sets value to Float 30.34
 a.getFloat(); // returns double with value 30.34
 ```
 
-### String
+## String
 
 The string datatype stores a string of text.
 
@@ -102,7 +96,7 @@ a.setString("pie"); // Sets value to string "pie"
 a.getString(); // returns std::string with value "pie"
 ```
 
-### Boolean
+## Boolean
 
 The boolean datatype stores a true or false value.
 
@@ -121,6 +115,7 @@ bool getBoolean() const;
 // casts a variable to type boolean
 static Variable castBoolean(Variable value);
 ```
+
 Examples:
 
 ```cpp
@@ -133,9 +128,9 @@ a.setString(false); // Sets value to boolean false
 a.getString(); // returns bool with value false
 ```
 
-## Collection datatypes
+# Collection datatypes
 
-### List
+## List
 
 The list type can store a collection of Variables, which are index. A list can be locked to store only store elements of a specific datatype.
 
@@ -219,20 +214,20 @@ Apple
 12
 ```
 
-### Dictionary
+## Dictionary
 
-### Stack
+## Stack
 
-### Queue
+## Queue
 
-## Reference datatypes
+# Reference datatypes
 
-### Pointer
+## Pointer
 
-## Special datatypes
+# Special datatypes
 
-### None
+## None
 
-### Any
+## Any
 
-### Error
+## Error
