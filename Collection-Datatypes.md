@@ -78,6 +78,11 @@ list[1].appendListElement(Variable(12));
 std::cout << list.getListElement(0).getString() << "\n";
 // Access list using []
 std::cout << list[1][0].getInteger() << "\n";
+
+// Set value using setListElement()
+list.setListElement(0,Variable("orange"));
+list[0].setString("blueberry");
+std::cout << list[0].getString() << "\n";
 ```
 
 output
@@ -85,6 +90,7 @@ output
 ```
 Apple
 12
+blueberry
 ```
 
 # Dictionary
