@@ -125,3 +125,5 @@ Variable a(true);
 a.setString(false); // Sets value to boolean false
 a.getString(); // returns bool with value false
 ```
+
+# Pointer
