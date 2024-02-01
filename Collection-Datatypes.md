@@ -1,9 +1,11 @@
+Collection datatypes can store one or more Variables.
+
 [List](#List)
 [Dictionary](#Dictionary)
 
 # List
 
-The list type stores a collection of Variables.
+The list type stores a collection of Variables. Provides random access by index.
 
 ## Header
 
@@ -87,7 +89,7 @@ Apple
 
 # Dictionary
 
-A Dictionary stores a collection of Variable values that index by string keys.
+A Dictionary stores a collection of key value pairs. Each value a variable index by a string key.
 
 ## Header
 
