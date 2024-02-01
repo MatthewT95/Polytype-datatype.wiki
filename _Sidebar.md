@@ -1,3 +1,4 @@
-[Basic datatypes](basic-datatypes)
-[Collection datatypes](collection-datatypes)
-[Identity datatypes](Identity-datatypes)
+# Datatypes
+- [Basic datatypes](basic-datatypes)
+- [Collection datatypes](collection-datatypes)
+- [Identity datatypes](Identity-datatypes)
