@@ -1,3 +1,6 @@
+[List](#List)
+[Dictionary](#Dictionary)
+
 # List
 
 The list type stores a collection of Variables.
