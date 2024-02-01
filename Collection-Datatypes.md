@@ -1,6 +1,6 @@
 # List
 
-The list type can store a collection of Variables, which are index. A list can be locked to store only store elements of a specific datatype.
+The list type stores a collection of Variables.
 
 ## Header
 
@@ -83,6 +83,32 @@ Apple
 ```
 
 # Dictionary
+
+A Dictionary stores a collection of Variable values that index by string keys.
+
+## Header
+
+```cpp
+// Makes a variable a unlocked empty dictionary
+void makeDictionary();
+// Makes a variable a empty dictionary with elements lock to a given type
+void makeDictionary(Datatypes dt);
+// Creates an empty dictionary that is unlocked
+static Variable createDictionary();
+// Creates an empty dictionary that lock to a given type.
+//	also allows you have the variable type locked to dictionary
+static Variable createDictionary(Datatypes dt, bool locked = false);
+// Checks if a given key exists in the dictionary
+bool keyExists(std::string key);
+// Returns a reference to a dictionary value
+Variable& getDictionaryElement(std::string key);
+// Sets the value of a dictionary element with given key
+void setDictionaryElement(std::string key, Variable value);
+// Deletes a key value pair
+void removeDictionaryKey(std::string key);
+// Deletes all key value pairs
+void clearDictionaryKeys();
+```
 
 # Stack
 
