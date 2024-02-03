@@ -2,6 +2,14 @@
 
 The integer datatype stores a single whole number which can be negative,positive or zero.
 
+Index
+
+- [Integer](#integer)
+- [Float](#float)
+- [String](#string)
+- [Boolean](#boolean)
+- [Pointer](#pointer)
+
 ## Header
 
 ```cpp
