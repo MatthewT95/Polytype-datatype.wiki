@@ -2,21 +2,21 @@ Collection datatypes can store one or more Variables.
 
 Index
 - [List](#List)
-	- [Header](#Header)
+	- [Functions](#Functions)
 	- [Creating a new list](#creating-a-new-list)
 	- [appending elements](#appending-setting-and-accessing-list-elements)
 	- [setting elements](#appending-setting-and-accessing-list-elements)
 	- [accessing elements](#appending-setting-and-accessing-list-elements)
 - [Dictionary](#Dictionary)
-	-  [Header](#Header-1)
+	-  [Functions](#Functions-1)
 - [Stack](#Stack)
-	-  [Header](#Header-2)
+	-  [Functions](#Functions-2)
 
 # List
 
 The list type stores a collection of Variables. Provides random access by index.
 
-## Header
+## Functions
 
 ```cpp
 // Makes target variable a empty list
@@ -110,7 +110,7 @@ blueberry
 
 A Dictionary stores a collection of key value pairs. Each value a variable index by a string key.
 
-## Header
+## Functions
 
 ```cpp
 // Makes a variable a unlocked empty dictionary
@@ -138,7 +138,7 @@ void clearDictionaryKeys();
 
 Stores a collection of elements that can be retrieved in FILO order. 
 
-## Header
+## Functions
 
 ```cpp
 // Stack
