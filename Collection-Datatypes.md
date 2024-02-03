@@ -138,6 +138,76 @@ void removeDictionaryKey(std::string key);
 // Deletes all key value pairs
 void clearDictionaryKeys();
 ```
+## Create a new dictionary
+
+```cpp
+Variable dict1;
+Variable dict2;
+
+// Makes a variable an empty dictionary
+dict1.makeDictionary();
+// Makes a variable an empty dictionary of Integer values
+dict2.makeDictionary(Datatypes::Integer);
+
+// Assigns dict3 an empty dictionary
+Variable dict3 = Variable::createDictionary();
+// Assigns dict4 an empty dictionary of Strings
+Variable dict4 = Variable::createDictionary(Datatypes::String);
+```
+
+## Get and Set Key values
+
+```cpp
+Variable dict1 = Variable::createDictionary();
+
+// Sets value at key a to Integer 55 using setDictionaryElement
+dict1.setDictionaryElement("a", Variable(55));
+// Sets value at key b to Integer 73 using []
+dict1["b"] = Variable(73);
+
+// Gets value of key a using getDictionaryElement
+std::cout << "a: " << dict1.getDictionaryElement("a").getInteger() << "\n";
+// Gets value of key b using []
+std::cout << "b: " << dict1["b"].getInteger() << "\n";
+```
+
+output
+
+```
+a: 55
+b: 73
+```
+
+## Key exists, remove key and clear keys
+
+```cpp
+Variable dict1 = Variable::createDictionary();
+
+// Sets value at key a to Integer 55 using setDictionaryElement
+dict1.setDictionaryElement("a", Variable(55));
+// Sets value at key b to Integer 73 using []
+dict1["b"] = Variable(73);
+
+// Checks if key exits and prints result
+std::cout << "a exists: " << std::boolalpha << dict1.keyExists("a") << "\n";
+std::cout << "c exists: " << std::boolalpha << dict1.keyExists("c") << "\n";
+
+// Removes key a
+dict1.removeDictionaryKey("a");
+std::cout << "a exists: " << std::boolalpha << dict1.keyExists("a") << "\n";
+// Removes all keys
+dict1.clearDictionaryKeys();
+std::cout << "b exists: " << std::boolalpha << dict1.keyExists("b") << "\n";
+```
+
+output
+
+```
+a exists: true
+c exists: false
+a exists: false
+b exists: false
+```
 
 # Stack
 
