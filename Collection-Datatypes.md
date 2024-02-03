@@ -1,7 +1,12 @@
 Collection datatypes can store one or more Variables.
 
+Index
 - [List](#List)
 	- [Header](#Header)
+	- [Creating a new list](#creating-a-new-list)
+	- [appending elements](#appending,-setting-and-accessing-list-elements)
+	- [setting elements](#appending,-setting-and-accessing-list-elements)
+	- [accessing elements](#appending,-setting-and-accessing-list-elements)
 - [Dictionary](#Dictionary)
 	-  [Header](#Header-1)
 - [Stack](#Stack)
