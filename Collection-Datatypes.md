@@ -1,11 +1,11 @@
 Collection datatypes can store one or more Variables.
 
 - [List](#List)
-	- [Header](Header-1)
+	- [Header](#Header)
 - [Dictionary](#Dictionary)
-	-  [Header](Header-2)
+	-  [Header](#Header-1)
 - [Stack](#Stack)
-	-  [Header](Header-3)
+	-  [Header](#Header-2)
 
 # List
 
