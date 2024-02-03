@@ -11,6 +11,11 @@ Index
 	-  [Functions](#Functions-1)
 - [Stack](#Stack)
 	-  [Functions](#Functions-2)
+	- [Creating new stack](#creating-new-stack)
+	- [Push value](#push-and-pop-values)
+	- [Pop value](#push-and-pop-values)
+	- [Edit top value](#accessing-and-editing-top-value)
+	-  [Accessing top value](#accessing-and-editing-top-value)
 
 # List
 
