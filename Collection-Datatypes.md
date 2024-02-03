@@ -185,10 +185,38 @@ std::cout << st1.stackPop().getInteger() << "\n";
 // Gets top value, 23, and pops it off the stack
 std::cout << st1.stackPop().getInteger() << "\n";
 ```
+
 output
 ```
 45
 22
+```
+
+## Accessing and editing top value
+
+```cpp
+Variable st1 = Variable::createStack();
+// Loads stack with values
+st1.stackPush(Variable("Apple"));
+st1.stackPush(Variable("Orange"));
+
+// Edits top value on stack
+st1.stackTop() = Variable("Strawberry");
+
+// Prints out all values in FILO order
+while (!st1.isStackEmpty())
+{
+    // Accesses the top value of the stack
+    std::cout << st1.stackTop().getString() << "\n";
+    st1.stackPop();
+}
+```
+
+output
+
+```
+Strawberry
+Apple
 ```
 
 # Queue
