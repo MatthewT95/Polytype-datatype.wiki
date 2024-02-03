@@ -154,4 +154,41 @@ Variable stackPop();
 Variable& stackTop();
 ```
 
+## Creating a new stack
+
+```cpp
+Variable st1;
+Variable st2;
+
+// Makes variable st1 an empty stack
+st1.makeStack();
+// Makes variable st2 an empty stack that can only hold Integer values
+st2.makeStack(Datatypes::Integer);
+
+// Assigns to a new variable st3 an empty stack
+Variable st3 = Variable::createStack();
+// Assigns to a new variable st4 an empty stack that can only hold Float values
+Variable st4 = Variable::createStack(Datatypes::Float);
+```
+
+## Push and pop values
+
+```cpp
+Variable st1 = Variable::createStack();
+// Pushes value 23 onto stack
+st1.stackPush(Variable(23));
+// Pushes value 45 onto stack
+st1.stackPush(Variable(45));
+
+// Gets top value, 45, and pops it off the stack
+std::cout << st1.stackPop().getInteger() << "\n";
+// Gets top value, 23, and pops it off the stack
+std::cout << st1.stackPop().getInteger() << "\n";
+```
+output
+```
+45
+22
+```
+
 # Queue
